@@ -1,6 +1,6 @@
 [package]
 name          = "antneuro"
-version       = "0.0.1"
+version       = "0.0.2"
 edition       = "2021"
 rust-version  = "1.94"
 description   = "Rust driver for ANT Neuro eego amplifiers (eego SDK, loaded at runtime)"
